@@ -253,7 +253,7 @@
           <button class="close" onclick="closePopup()">Schließen</button>`;
       }
 
-      // Türchen 13 → Flip-Card mit Rückseite (3.Advent)
+      // Türchen 13 → Flip-Card mit Rückseite (3. Advent)
       else if(num === 13){
         popupEl.innerHTML = `
           <div class="flip-card" onclick="this.classList.toggle('flipped')">
@@ -285,7 +285,7 @@
           <button class="close" onclick="closePopup()">Schließen</button>`;
       }
 
-      // Türchen 20 → Flip-Card mit Rückseite (Advent)
+      // Türchen 20 → Flip-Card mit Rückseite (4. Advent)
       else if(num === 20){
         popupEl.innerHTML = `
           <div class="flip-card" onclick="this.classList.toggle('flipped')">
@@ -318,7 +318,7 @@
           <button class="close" onclick="closePopup()">Schließen</button>`;
       }
 
-     // Türchen 24 → Flip-Card + Sternenregen
+      // Türchen 24 → Flip-Card + Sternenregen
       else if(num === 24){
         popupEl.innerHTML = `
           <div class="flip-card" onclick="this.classList.toggle('flipped')">
@@ -331,13 +331,28 @@
               <!-- Rückseite -->
               <div class="flip-card-back">
                 <p>
-                  Heiligabend legt sich wie ein sanfter Mantel über die Welt, draußen tanzen die Flocken, drinnen leuchtet das Feuer, und in allem spüre ich dich, Mum – mein Herz, mein Zuhause, mein Licht. Ich, dein Leggi, danke dir für jede stille Geste, für jedes Lächeln, das unser Leben heller macht, und für die Liebe, die uns trägt wie ein Stern durch die Nacht. Weihnachten ist mit dir kein Datum, sondern ein Versprechen: dass Wärme bleibt, dass Hoffnung wächst, dass wir Hand in Hand durch alle Zeiten gehen. Heute, am 24., möchte ich dir sagen: du bist mein größtes Geschenk, mein Frieden und mein Glück, und ich wünsche dir, dass dieses Fest dich umarmt wie ich es tue – mit all meiner Wärme, mit all meiner Liebe und meiner Wurzelnase, mit all meinem Herzen. Frohe Weihnachten, meine Mum.<br><br>
-                  ✨ „Wo du bist, ist Weihnachten.“
-                </p>
-              </div>
-            </div>
-          </div>
-          <button class="close" onclick="closePopup()">Schließen</button>`;
+                  ✨🎄 Heiligabend 2026 🎄✨
+
+            Heiligabend legt sich wieder wie ein sanfter Mantel über die Welt. Draußen glitzern die Sterne am winterlichen Himmel, drinnen leuchten die Kerzen am Christbaum und schenken dem Raum ihre warme Geborgenheit. 🕯️✨
+            
+            In dieser besonderen Stille denke ich an das, was Weihnachten wirklich ausmacht: Familie, Zusammenhalt und die Menschen, die unser Herz zu einem Zuhause machen. Und dabei denke ich vor allem an dich, Mum. ❤️
+            
+            Du warst immer da, mit deiner Liebe, deiner Geduld und deinem großen Herzen. Für viele Dinge findet man im Leben die richtigen Worte, aber für Dankbarkeit oft nicht. Deshalb möchte ich heute einfach sagen: Danke. Danke für alles, was du gegeben hast, für all die Wärme, die du in unsere Familie gebracht hast, und für die unzähligen Momente, die unser Leben heller gemacht haben. 🌟
+            
+            Heuer leuchtet Weihnachten für uns vielleicht noch ein wenig heller, weil unsere kleine Leona 👑❤️ Teil unseres Lebens ist. Wenn wir ihr Lächeln sehen, spüren wir, wie sich die schönsten Erinnerungen mit neuen Wundern verbinden. Und genau darin liegt für mich der Zauber dieses Abends.
+            
+            Möge dieser Heilige Abend dein Herz mit Frieden erfüllen, dir Kraft schenken und dich daran erinnern, wie sehr du geliebt wirst. ❤️
+            
+            Denn Weihnachten ist für mich nicht nur ein Fest, sondern das Gefühl, angekommen zu sein. Und ein großer Teil dieses Gefühls bist du.
+            
+            
+            
+            ✨ Mum, heute ist 💫 Heiliger Abend 🎄. Danke, dass du unser Leben mit deiner Liebe, deiner Wärme und deinem großen Herzen bereicherst. Möge das Christkind dir all das Gute zurückgeben, das du anderen schenkst. ❤️🎄✨
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                      <button class="close" onclick="closePopup()">Schließen</button>`;
 
         // Sternenregen erzeugen
         const starsContainer = document.createElement("div");
@@ -362,7 +377,6 @@
           </div>
           <button class="close" onclick="closePopup()">Schließen</button>`;
       }
-
       // Popup anzeigen mit Bounce-Effekt
       popupEl.style.display = "block";
       popupEl.style.top = "50%";
@@ -371,7 +385,6 @@
       popupEl.classList.add("bounce");
       setTimeout(() => popupEl.classList.remove("bounce"), 600);
     }
-
     function closePopup(){
       const popupEl = document.getElementById("popup");
       popupEl.style.display = "none"; 
