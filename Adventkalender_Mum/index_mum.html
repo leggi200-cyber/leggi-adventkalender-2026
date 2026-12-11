@@ -319,23 +319,20 @@
       }
 
       // Türchen 24 → Flip-Card + Sternenregen
-      else if(num === 24){
-        popupEl.innerHTML = `
-          <div class="flip-card" onclick="this.classList.toggle('flipped')">
-            <div class="flip-card-inner">
-              <!-- Vorderseite -->
-              <div class="flip-card-front">
-                ${door.img ? `<img src="${door.img}" alt="Aquarell">` : ""}
-                <p>${door.text}</p>
-              </div>
-              <!-- Rückseite -->
-              <div class="flip-card-back"
-              
-              function openDoor(num){
-      const door = contents[num]; 
-      if(!door) return;
-      const popupEl = document.getElementById("popup"); 
-      popupEl.innerHTML = "";
+else if(num === 24){
+  popupEl.innerHTML = `
+    <div class="flip-card" onclick="this.classList.toggle('flipped')">
+      <div class="flip-card-inner">
+
+        <!-- Vorderseite -->
+        <div class="flip-card-front">
+          ${door.img ? `<img src="${door.img}" alt="Aquarell">` : ""}
+          <p>${door.text}</p>
+        </div>
+
+        <!-- Rückseite -->
+        <div class="flip-card-back">
+          <p>
 
       // Türchen 12 → normales Popup
       if(num === 12){
