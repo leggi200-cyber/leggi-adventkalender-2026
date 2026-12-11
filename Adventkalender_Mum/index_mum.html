@@ -331,34 +331,204 @@
               <!-- Rückseite -->
               <div class="flip-card-back">
                   <p>
+                      function openDoor(num){
+      const door = contents[num]; 
+      if(!door) return;
+      const popupEl = document.getElementById("popup"); 
+      popupEl.innerHTML = "";
+
+      // Türchen 12 → normales Popup
+      if(num === 12){
+        popupEl.innerHTML = `
+          <div class="popup-content">
+            <div>${door.img ? `<img src="${door.img}">` : ""}</div>
+            <div><p>${door.text}</p></div>
+          </div>
+          <button class="close" onclick="closePopup()">Schließen</button>`;
+      }
+
+      // Türchen 13 → Flip-Card mit Rückseite (3.Advent)
+      else if(num === 13){
+        popupEl.innerHTML = `
+          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <div class="flip-card-inner">
+              <!-- Vorderseite -->
+              <div class="flip-card-front">
+                ${door.img ? `<img src="${door.img}" alt="Aquarell">` : ""}
+                <p>${door.text}</p>
+              </div>
+              <!-- Rückseite -->
+              <div class="flip-card-back">
+                <p>
+                  🎄 3. Advent – Die Geschichte vom dritten Lichtlein<br><br>
+                  Am Morgen des dritten Adventssonntags war das Haus noch ganz still. 
+                  Nur der Duft von Zimt und Orangen schlich sich durch die Räume, 
+                  und draußen glitzerte der Frost wie feiner Puderzucker auf den Zweigen.<br><br>
+                  Leggi zündete das dritte Lichtlein an – vorsichtig, fast feierlich. 
+                  Drei Lichter, drei Wünsche, sagte er leise. Eins für Frieden, eins für Wärme, und eins für dich.<br><br>
+                  Mum lächelte, legte ihm die Hand auf den Rücken und sagte: 
+                  Dann fehlt nur noch das vierte – das für die Hoffnung.<br><br>
+                  Sie saßen da, mit heißer Schokolade, Keksen, Decke und Wärmflasche 
+                  und hörten, wie das Licht zu flüstern begann: 
+                  „Es ist nicht wichtig, wie laut die Welt ist – solange ein Licht für dich brennt, ist alles gut.“<br><br>
+                  ✨ „Drei Lichter, drei Wünsche…“
+                </p>
+              </div>
+            </div>
+          </div>
+          <button class="close" onclick="closePopup()">Schließen</button>`;
+      }
+
+      // Türchen 20 → Flip-Card mit Rückseite (Advent)
+      else if(num === 20){
+        popupEl.innerHTML = `
+          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <div class="flip-card-inner">
+              <!-- Vorderseite -->
+              <div class="flip-card-front">
+                ${door.img ? `<img src="${door.img}" alt="Aquarell">` : ""}
+                <p>${door.text}</p>
+              </div>
+              <!-- Rückseite -->
+              <div class="flip-card-back">
+                <p>
+                  🎄 4. Advent – Die Geschichte vom vierten Lichtlein<br><br>
+                  Am Morgen des vierten Adventssonntags war die Stube schon voller Kerzenschein. 
+                  Drei Flammen tanzten leise, und dann kam die vierte dazu – 
+                  ein kleines Licht, das nicht nur Wärme brachte, sondern ein Augenzwinkern.<br><br>
+                  „Ich bin die Hoffnung“, flüsterte die Kerze, 
+                  „und ich bin stärker, als ihr manchmal glaubt. 
+                  Ich halte euch durch die langen Nächte, ich trage euch über die stillen Tage, 
+                  und ich erinnere euch: Bald ist Weihnachten, und alles wird hell.“<br><br>
+                  Die Familie rückte näher zusammen, Tee dampfte in den Tassen, 
+                  und draußen legte sich Schnee wie ein weißes Tuch über die Welt. 
+                  Vier Lichter, vier Stimmen – und die vierte sang von Hoffnung, 
+                  so klar, dass selbst die Stille lächelte.<br><br>
+                  ✨ „Vier Lichter, vier Stimmen…“
+                </p>
+              </div>
+            </div>
+          </div>
+          <button class="close" onclick="closePopup()">Schließen</button>`;
+      }
+
+      // Türchen 24 → Flip-Card + Sternenregen
+      else if(num === 24){
+        popupEl.innerHTML = `
+          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <div class="flip-card-inner">
+              <!-- Vorderseite -->
+              <div class="flip-card-front">
+                ${door.img ? `<img src="${door.img}" alt="Aquarell">` : ""}
+                <p>${door.text}</p>
+              </div>
+              <!-- Rückseite -->
+              <div class="flip-card-back">
+                  <p>
                   ✨🎄 Heiligabend 2026 🎄✨<br><br>
+                  
+                  Wieder ist Heiligabend geworden. Draußen liegt die Welt still unter ihrem Winterkleid, während drinnen die Kerzen am Christbaum ihr warmes Licht verschenken. Jeder goldene Schein erzählt von Geborgenheit, von gemeinsamen Erinnerungen und von all den Wegen, die wir miteinander gegangen sind.<br><br>
+                  
+                  Wenn ich heute neben dir sitze, Mum, dann denke ich nicht an die vergangenen Monate, sondern an die vielen Jahre, die uns miteinander verbinden. An die schönen Zeiten, die lustigen Augenblicke, die Herausforderungen, die wir gemeinsam gemeistert haben, und an all die kleinen Dinge, die unser Leben reich gemacht haben.<br><br>
+                  
+                  Man sagt, Weihnachten sei das Fest der Liebe. Für mich bedeutet es noch mehr. Es ist die Zeit, in der man innehält und erkennt, was wirklich zählt. Und wenn ich in mein Herz hineinhöre, dann finde ich dort vor allem eines: Dankbarkeit.<br><br>
+                  
+                  Dankbarkeit dafür, dass wir unseren Weg gemeinsam gehen dürfen. Dankbarkeit für die Wärme unseres Zuhauses. Dankbarkeit für all die Augenblicke, die wir teilen durften und hoffentlich noch lange teilen werden.<br><br>
+                  
+                  Und heuer gibt es noch ein ganz besonderes Weihnachtsgeschenk: unsere kleine Leona. 👑❤️<br><br>
+                  
+                  Wenn wir ihr Lächeln sehen, ihre neugierigen Blicke, ihre kleinen Entdeckungen und ihre Freude an der Welt, dann erinnert sie uns daran, wie kostbar das Leben ist. Sie bringt Licht in unsere Herzen, so wie die Sterne Licht in die Winternacht bringen.<br><br>
+                  
+                  Heute wünsche ich mir keine großen Geschenke. Ich wünsche mir nur Gesundheit, gemeinsame Zeit, ein friedliches Zuhause und dass wir noch viele Weihnachtsabende miteinander verbringen dürfen.<br><br>
+                  
+                  Denn wenn ich an Weihnachten denke, dann denke ich nicht zuerst an Geschenke oder an den Christbaum.<br><br>
+                  
+                  Ich denke an unsere kleine Leona.<br>
+                  Ich denke an unsere Familie.<br>
+                  Und ich denke an dich. ❤️<br><br>
+                  
+                  ✨ Mum, heute ist 💫 Heiliger Abend 🎄.<br><br>
+                  
+                  Danke für deine Liebe, deine Geduld, dein großes Herz, für dein Lachen, deine Nähe und dafür, dass du mein Leben jeden Tag aufs Neue bereicherst.<br><br>
+                  
+                  Mit dir ist Weihnachten nicht nur ein Fest.<br>
+                  Mit dir ist Weihnachten ein Zuhause. ❤️🎄✨
 
-                    Wieder ist Heiligabend geworden. Draußen liegt die Welt still unter ihrem Winterkleid, während drinnen die Kerzen am Christbaum ihr warmes Licht verschenken. Jeder goldene Schein erzählt von Geborgenheit, von gemeinsamen Erinnerungen und von all den Wegen, die wir miteinander gegangen sind.<br><br>
+                </p>
+              </div>
+            </div>
+          </div>
+          <button class="close" onclick="closePopup()">Schließen</button>`;
 
-                    Wenn ich heute neben dir sitze, Mum, dann denke ich nicht an die vergangenen Monate, sondern an die vielen Jahre, die uns miteinander verbinden. An die schönen Zeiten, die lustigen Augenblicke, die Herausforderungen, die wir gemeinsam gemeistert haben, und an all die kleinen Dinge, die unser Leben reich gemacht haben.<br><br>
+        // Sternenregen erzeugen
+        const starsContainer = document.createElement("div");
+        starsContainer.className = "stars";
+        document.body.appendChild(starsContainer);
+        for(let i=0; i<50; i++){
+          const star = document.createElement("div");
+          star.className = "star";
+          star.style.left = Math.random()*100 + "vw";
+          star.style.animationDuration = (2 + Math.random()*3) + "s";
+          starsContainer.appendChild(star);
+        }
+        setTimeout(()=> starsContainer.remove(), 5000);
+      }
 
-                    Man sagt, Weihnachten sei das Fest der Liebe. Für mich bedeutet es noch mehr. Es ist die Zeit, in der man innehält und erkennt, was wirklich zählt. Und wenn ich in mein Herz hineinhöre, dann finde ich dort vor allem eines: Dankbarkeit.<br><br>
+      // Alle anderen Türchen → normales Popup
+      else {
+        popupEl.innerHTML = `
+          <div class="popup-content">
+            <div>${door.img ? `<img src="${door.img}">` : ""}</div>
+            <div><p>${door.text}</p></div>
+          </div>
+          <button class="close" onclick="closePopup()">Schließen</button>`;
+      }
 
-                    Dankbarkeit dafür, dass wir unseren Weg gemeinsam gehen dürfen. Dankbarkeit für die Wärme unseres Zuhauses. Dankbarkeit für all die Augenblicke, die wir teilen durften und hoffentlich noch lange teilen werden.<br><br>
+      // Popup anzeigen mit Bounce-Effekt
+      popupEl.style.display = "block";
+      popupEl.style.top = "50%";
+      popupEl.style.left = "50%";
+      popupEl.style.transform = "translate(-50%, -50%)";
+      popupEl.classList.add("bounce");
+      setTimeout(() => popupEl.classList.remove("bounce"), 600);
+    }
 
-                    Und heuer gibt es noch ein ganz besonderes Weihnachtsgeschenk: unsere kleine Leona. 👑❤️<br><br>
+    function closePopup(){
+      const popupEl = document.getElementById("popup");
+      popupEl.style.display = "none"; 
+      popupEl.innerHTML = "";
+      popupEl.style.left = "50%";
+      popupEl.style.transform = "translate(-50%, -50%)";
+    }
 
-                    Wenn wir ihr Lächeln sehen, ihre neugierigen Blicke, ihre kleinen Entdeckungen und ihre Freude an der Welt, dann erinnert sie uns daran, wie kostbar das Leben ist. Sie bringt Licht in unsere Herzen, so wie die Sterne Licht in die Winternacht bringen.<br><br>
+    // Drag & Drop fürs Popup – nur wenn NICHT auf Flip-Card geklickt
+    const popupEl = document.getElementById("popup");
+    let isDragging = false, offsetX = 0, offsetY = 0;
 
-                    Heute wünsche ich mir keine großen Geschenke. Ich wünsche mir nur Gesundheit, gemeinsame Zeit, ein friedliches Zuhause und dass wir noch viele Weihnachtsabende miteinander verbringen dürfen.<br><br>
+    if(popupEl){
+      popupEl.addEventListener("mousedown",(e)=>{
+        // Wenn Klick auf Flip-Card oder deren Inhalt → kein Drag
+        if(e.target.closest(".flip-card")) return;
+        if(e.target.classList.contains("close")) return;
 
-                    Denn wenn ich an Weihnachten denke, dann denke ich nicht zuerst an Geschenke oder an den Christbaum.<br><br>
+        isDragging = true;
+        const rect = popupEl.getBoundingClientRect();
+        offsetX = e.clientX - rect.left; 
+        offsetY = e.clientY - rect.top;
+        popupEl.style.transform = "none";
+      });
 
-                    Ich denke an unsere kleine Leona.<br>
-                    Ich denke an unsere Familie.<br>
-                    Und ich denke an dich. ❤️<br><br>
+      document.addEventListener("mousemove",(e)=>{
+        if(!isDragging) return;
+        popupEl.style.left = (e.clientX - offsetX) + "px";
+        popupEl.style.top = (e.clientY - offsetY) + "px";
+      });
 
-                    ✨ Mum, heute ist 💫 Heiliger Abend 🎄.<br><br>
-
-                    Danke für deine Liebe, deine Geduld, dein großes Herz, für dein Lachen, deine Nähe und dafür, dass du mein Leben jeden Tag aufs Neue bereicherst.<br><br>
-
-                    Mit dir ist Weihnachten nicht nur ein Fest.<br>
-                    Mit dir ist Weihnachten ein Zuhause. ❤️🎄✨
+      document.addEventListener("mouseup",()=>{isDragging=false;});
+    }
+  </script>
+</body>
+</html>
                 </p>
               </div>
             </div>
