@@ -319,18 +319,17 @@
       }
 
      // Türchen 24 → Flip-Card + Sternenregen
-else if(num === 24){
-  popupEl.innerHTML = `
-    <div class="flip-card" onclick="this.classList.toggle('flipped')">
-      <div class="flip-card-inner">
-
-        <!-- Vorderseite -->
-        <div class="flip-card-front">
-          ${door.img ? `<img src="${door.img}" alt="Aquarell">` : ""}
-          <p>${door.text}</p>
-        </div>
-
-        <!-- Rückseite -->
+        else if(num === 24){
+        popupEl.innerHTML = `
+          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <div class="flip-card-inner">
+              <!-- Vorderseite -->
+              <div class="flip-card-front">
+                ${door.img ? `<img src="${door.img}" alt="Aquarell">` : ""}
+                <p>${door.text}</p>
+              </div>
+              <!-- Rückseite -->
+              <div class="flip-card-back">
         <div class="flip-card-back">
           <p>
             ✨🎄 Heiligabend 2026 🎄✨<br><br>
